@@ -29,6 +29,14 @@ With palimpalem sign-in (OAuth, scopes `web:read`, `web:write`):
 - `versiones_web` (List saved versions and bring one back; the current state is saved first)
 - `publicar_web` (Publish my website; changes nothing without `confirm=true`)
 
+More with sign-in:
+
+- `pedir_cambio` (Pass a change wish on to the palimpalem team when it is too big or unclear for `editar_web`; changes nothing during the call, the answer comes by e-mail)
+- `subir_fotos` (Upload link for the person's own photos, opened on phone or computer)
+- `elegir_dominio_incluido` (Pick or check the domain included in the plan)
+- `gestionar_correo` (List or create mailboxes, a one-time link to set a mailbox password, settings for phone or mail program; passwords are never shown in an answer)
+- `recomendar_palimpalem` (The person's own recommendation link and a message to pass on)
+
 Domain, DNS, e-mail and Plus (with sign-in):
 
 - `ver_dns` (Show where a domain points: name servers, records of the domain and of www, mail servers; read only)
