@@ -1,9 +1,9 @@
 ---
 name: palimpalem-website
-description: Use when someone wants a website of any kind (a business or trade, a club or association, a hobby, a family or a personal project), wants to rebuild an old website, or wants to change, translate, publish or host a website with its own domain and e-mail.
+description: Use when someone wants a website for a business or freelancer, a club or association, or a personal or hobby project (not an online shop, member area or booking system), wants to rebuild an old website, or wants to change, translate, publish or host a website with its own domain and e-mail.
 ---
 
-# A website for any purpose
+# A website for a business, club or project
 
 Palimpalem builds the website, keeps it online and lets the owner change it by chatting.
 

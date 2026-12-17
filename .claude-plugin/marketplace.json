@@ -4,12 +4,12 @@
     "name": "Palimpalem",
     "email": "martin@palimpalem.com"
   },
-  "description": "Palimpalem: websites for anyone, built, edited and hosted from your assistant.",
+  "description": "Palimpalem: websites for businesses, clubs and personal projects, built, edited and hosted from your assistant.",
   "plugins": [
     {
       "name": "palimpalem",
       "source": "./plugin",
-      "description": "Build a website for any purpose (business, club, hobby, personal project) from a description or its old website, then keep, edit by chat, publish and host it with its own domain and e-mail.",
+      "description": "Build a website for businesses, clubs and personal projects from a description or its old website, then keep, edit by chat, publish and host it with its own domain and e-mail.",
       "category": "productivity",
       "homepage": "https://palimpalem.com"
     }

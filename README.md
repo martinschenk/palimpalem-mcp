@@ -1,6 +1,6 @@
 # Palimpalem MCP server
 
-Remote MCP server of [Palimpalem](https://palimpalem.com): it builds a free draft website for any purpose (a business or trade, a club or association, a hobby, a family or a personal project) and returns a link where the person can view it.
+Remote MCP server of [Palimpalem](https://palimpalem.com): it builds a free draft website for businesses and freelancers, clubs and associations, and personal or hobby projects and returns a link where the person can view it.
 
 - **Endpoint:** `https://palimpalem.com/mcp` (Streamable HTTP, stateless)
 - **Authentication:** none for the first three tools; OAuth 2.1 (PKCE, dynamic client registration) for the account tools. Sign-in by a code sent by e-mail, also without an account. Discovery: `https://palimpalem.com/.well-known/oauth-protected-resource/mcp`
