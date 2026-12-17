@@ -1,13 +1,13 @@
 ---
-name: local-business-website
-description: Use when someone wants a website for a small local business (restaurant, shop, hairdresser, clinic, tradesperson, association), wants to rebuild an old business website, or wants to change, translate, publish or host such a website with its own domain and e-mail.
+name: palimpalem-website
+description: Use when someone wants a website of any kind (a business or trade, a club or association, a hobby, a family or a personal project), wants to rebuild an old website, or wants to change, translate, publish or host a website with its own domain and e-mail.
 ---
 
-# A website for a local business
+# A website for any purpose
 
 Palimpalem builds the website, keeps it online and lets the owner change it by chatting.
 
-1. **New website:** call `crear_borrador_web` with a `description` of the business (what,
+1. **New website:** call `crear_borrador_web` with a `description` of what the website is for (for a business: what,
    where, offer, contact) or the address of its `current_website`, and the `language`
    (es, de, en). It takes 15 to 60 seconds and returns a link to a draft, valid for 7 days.
    Give the person that link. No account is needed to look at it.
